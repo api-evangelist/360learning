@@ -152,6 +152,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [360Learning User Authorized Overlay](https://apis.io/overlays/360learning/360learning-user-authorized-overlay/)
 - [360Learning Webhook Overlay](https://apis.io/overlays/360learning/360learning-webhook-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [360Learning API Rules](https://apis.io/rules/360learning/360learning-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -179,6 +185,12 @@ Published request limits.
 
 - [360Learning Rate Limits](https://apis.io/rate-limits/360learning/360learning-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [360Learning Finops](https://apis.io/finops/360learning/360learning-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -199,18 +211,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.8** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 68.6** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 59.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 71.1 |
-| Developer ergonomics | 39.9 |
-| Access clarity | 68.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 76.2 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 66.0 |
 
-**Agent readiness 34.5** — agent-ready
+**Agent readiness 33.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -235,8 +247,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 35.3** — Education & Research
+**Regulatory alignment 29.4** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/360learning/](https://apis.io/providers/360learning/).
 
